@@ -3,76 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>German Learning | Home</title>
+    <title>Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <div class="logo">
-        <span>German</span>
-        <span class="red">Learning</span>
-        <div class="flag">
-            <i></i><i></i><i></i>
-        </div>
-    </div>
+    <h1 class="glow-title">
+        <span>C</span><span>A</span><span>L</span><span>C</span><span>U</span><span>L</span><span>A</span><span>T</span><span>O</span><span>R</span>
+    </h1>
 
     <nav>
-        <a href="index.html">Home</a>
-        <a href="a1-a2.html">A1–A2</a>
-        <a href="b1-b2.html">B1–B2</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="tips.html">Calculator Tips</a>
     </nav>
 </header>
 
-<section class="hero">
-    <h1>Learn German Language</h1>
-    <p>Start your German language journey with us.</p>
+<main class="main-container">
 
-    <div class="search-box">
-        <input type="text" id="searchInput"
-        placeholder="Search German courses...">
-        <button onclick="searchCourses()">⌕</button>
-    </div>
-</section>
+    <section class="calculator">
 
-<section class="courses">
-    <h2>Our German Courses</h2>
-    <p class="subtitle">Choose your learning level</p>
-
-    <div class="course-container">
-
-        <div class="course-card">
-            <h3>A1 – A2</h3>
-            <p>Beginner to Elementary German</p>
-            <p>Learn basic vocabulary, grammar and communication.</p>
-            <a href="a1-a2.html" class="btn">Explore Course</a>
+        <div class="calculator-heading">
+            <span>MY CALCULATOR</span>
+            <span class="power-light">●</span>
         </div>
 
-        <div class="course-card">
-            <h3>B1 – B2</h3>
-            <p>Intermediate to Upper Intermediate</p>
-            <p>Improve your speaking, writing and understanding.</p>
-            <a href="b1-b2.html" class="btn">Explore Course</a>
+        <div class="display">
+            <div id="history"></div>
+            <div id="screen">0</div>
         </div>
 
-    </div>
-</section>
+        <div class="buttons">
 
-<section class="about">
-    <h2>Why Learn German?</h2>
-    <p>
-        German language opens opportunities for education,
-        career development and communication in Germany.
-        Start learning step by step with our courses.
-    </p>
-</section>
+            <button class="btn clear" data-action="clear">AC</button>
+            <button class="btn special" data-action="delete">DEL</button>
+            <button class="btn special" data-value="%">%</button>
+            <button class="btn operator" data-value="/">÷</button>
+
+            <button class="btn number" data-value="7">7</button>
+            <button class="btn number" data-value="8">8</button>
+            <button class="btn number" data-value="9">9</button>
+            <button class="btn operator" data-value="*">×</button>
+
+            <button class="btn number" data-value="4">4</button>
+            <button class="btn number" data-value="5">5</button>
+            <button class="btn number" data-value="6">6</button>
+            <button class="btn operator" data-value="-">−</button>
+
+            <button class="btn number" data-value="1">1</button>
+            <button class="btn number" data-value="2">2</button>
+            <button class="btn number" data-value="3">3</button>
+            <button class="btn operator" data-value="+">+</button>
+
+            <button class="btn special" data-action="sign">+/-</button>
+            <button class="btn number" data-value="0">0</button>
+            <button class="btn number" data-value=".">.</button>
+            <button class="btn equal" data-action="calculate">=</button>
+
+        </div>
+
+    </section>
+
+    <p class="calculator-caption">Simple • Smart • Accurate</p>
+
+</main>
 
 <footer>
-    <h3>German Learning</h3>
-    <p>Email: germanlearning@example.com</p>
-    <p>Contact: +92 300 0000000</p>
-    <a href="privacy.html">Privacy Policy</a>
-    <p>© 2026 German Learning. All Rights Reserved.</p>
+    <div class="footer-info">
+        <span>Contact: +92 300 0000000</span>
+        <span>Email: calculator@example.com</span>
+    </div>
+    <p>© 2026 Calculator. All Rights Reserved.</p>
 </footer>
 
 <script src="script.js"></script>
